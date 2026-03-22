@@ -1,0 +1,32 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+
+model Event {                                                                                                                              
+  id              Int     @id                                                                                                            
+  title           String
+  lead_text       String?
+  description     String?
+  date_start      String?
+  date_end        String?
+  cover_url       String?                                                                                                                  
+  address_name    String?
+  address_street  String?                                                                                                                  
+  address_zipcode String?                                                                                                                
+  address_city    String?
+  price_type      String?
+  price_detail    String?
+  qfap_tags       String?                                                                                                                  
+  url             String?                                                                                                                  
+}              

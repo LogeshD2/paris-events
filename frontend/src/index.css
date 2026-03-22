@@ -1,0 +1,37 @@
+@import "tailwindcss";  
+@plugin "tailwindcss-animate";  
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+
+
+:root {
+  --accent: #aa3bff;
+  --bg: #fff;
+  --text: #08060d;
+  --border: #e5e4e7;
+  --font-display: 'DM Serif Display', serif;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+}
+                                                                                                                                        
+.font-display {                                                                                                                            
+  font-family: var(--font-display);                                                                                                        
+}  
